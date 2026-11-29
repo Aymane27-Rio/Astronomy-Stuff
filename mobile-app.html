@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#070b16" />
+  <meta name="description" content="Preview a mobile-first Cosmic Phenomena astronomy companion." />
+  <title>Cosmic Phenomena | Mobile App Preview</title>
+  <link rel="stylesheet" href="assets/css/mobile-app.css" />
+</head>
+<body>
+  <main class="app-studio">
+    <section class="studio-intro" aria-label="About this app concept">
+      <a class="studio-back" href="index.html">← Back to the astronomy atlas</a>
+      <div class="studio-mark" aria-hidden="true">✦</div>
+      <p class="studio-eyebrow">A MOBILE EXPERIENCE CONCEPT</p>
+      <h1>Your universe,<br /><span>in your pocket.</span></h1>
+      <p class="studio-lede">A first look at Cosmic Phenomena as a companion for Android and iOS: explore astronomy, follow the sky, and save topics for later.</p>
+      <div class="studio-chips"><span>Guest-first</span><span>Android + iOS direction</span><span>No account needed</span></div>
+      <div class="studio-note"><span class="note-spark">✧</span><p><strong>A clickable visual prototype.</strong> It uses the project’s current astronomy chapters. There’s no registration, login, or server-side profile.</p></div>
+      <div class="studio-bottom"><a href="skywatching.html">Read the Skywatching guide ↗</a><span>DESIGN PREVIEW · 01</span></div>
+    </section>
+
+    <section class="device-stage" aria-label="Interactive mobile app preview">
+      <div class="device-frame">
+        <div class="device-screen">
+          <div class="device-island" aria-hidden="true"></div>
+          <div class="phone-status"><span>9:41</span><span class="status-icons" aria-hidden="true"><i></i><i></i><b>▰</b></span></div>
+          <header class="app-topbar">
+            <a class="app-wordmark" href="index.html" aria-label="Return to Cosmic Phenomena website"><span class="app-logo" aria-hidden="true">✦</span><span><strong>COSMIC</strong><small>PHENOMENA</small></span></a>
+            <span class="guest-pill"><span></span> GUEST</span>
+          </header>
+
+          <div class="app-views">
+            <section class="app-view is-active" id="view-discover" data-view="discover" role="tabpanel" tabindex="0" aria-labelledby="discover-heading">
+              <div class="view-heading"><p class="view-eyebrow">YOUR COSMIC FIELD GUIDE</p><h2 id="discover-heading" tabindex="-1">Explore the<br />universe.</h2><p>Big questions. Beautiful worlds. Start anywhere.</p></div>
+              <article class="feature-card">
+                <div class="feature-art" aria-hidden="true"><div class="feature-orbit orbit-one"></div><div class="feature-orbit orbit-two"></div><div class="feature-orbit orbit-three"></div><div class="feature-sun"></div><div class="feature-planet"></div><div class="feature-moon"></div><span class="feature-star star-a">✦</span><span class="feature-star star-b">·</span></div>
+                <div class="feature-copy"><span class="feature-label">START CLOSE TO HOME</span><h3>Our Solar System</h3><p>Eight planets. One extraordinary neighborhood.</p><a href="solar-system.html">Explore the planets <span aria-hidden="true">↗</span></a></div>
+              </article>
+              <div class="section-row"><div><p class="section-eyebrow">PICK A PATH</p><h3>Explore by wonder</h3></div><button type="button" class="text-action" data-open-view="explore">See all</button></div>
+              <div class="quick-topics">
+                <a href="black-hole.html" class="quick-topic quick-hole"><span>◉</span><b>Black holes</b></a>
+                <a href="supernova.html" class="quick-topic quick-star"><span>✦</span><b>Star deaths</b></a>
+                <a href="galaxy.html" class="quick-topic quick-galaxy"><span>✺</span><b>Galaxies</b></a>
+              </div>
+              <article class="sky-promo"><div class="promo-orbit" aria-hidden="true">✧</div><div><span class="feature-label">LOOK UP</span><h3>Get to know your sky</h3><p>Planet lineups, Polaris, and the constellations in between.</p><button type="button" data-open-view="sky">Open sky guide</button></div></article>
+              <div class="app-footnote">A universe of ideas, made easier to explore.</div>
+            </section>
+
+            <section class="app-view" id="view-explore" data-view="explore" role="tabpanel" tabindex="0" aria-labelledby="explore-heading" hidden>
+              <div class="view-heading compact-heading"><p class="view-eyebrow">THE COSMIC LIBRARY</p><h2 id="explore-heading" tabindex="-1">Explore.</h2><p>Choose a subject and follow your curiosity.</p></div>
+              <label class="search-box"><span aria-hidden="true">⌕</span><input id="topic-search" type="search" placeholder="Search the universe" autocomplete="off" /><kbd>⌘ K</kbd></label>
+              <div class="library-meta"><span>ALL CHAPTERS</span><span id="topic-count">7 topics</span></div>
+              <div class="topic-list" id="topic-list"></div>
+              <p class="empty-search" id="empty-search" hidden>No chapters match that search. Try another space word.</p>
+            </section>
+
+            <section class="app-view" id="view-sky" data-view="sky" role="tabpanel" tabindex="0" aria-labelledby="sky-heading" hidden>
+              <div class="view-heading compact-heading"><p class="view-eyebrow">A GUIDE FOR WHEN YOU LOOK UP</p><h2 id="sky-heading" tabindex="-1">The night<br />is yours.</h2><p>Learn the shapes and motions that make the sky feel familiar.</p></div>
+              <article class="alignment-mini">
+                <div class="mini-sky" aria-hidden="true"><div class="mini-ecliptic"></div><i class="mini-world world-1"></i><i class="mini-world world-2"></i><i class="mini-world world-3"></i><i class="mini-world world-4"></i><span>THE ECLIPTIC</span></div>
+                <div class="mini-copy"><span class="feature-label">PLANETS IN VIEW</span><h3>One path across the sky</h3><p>Planet lineups are a matter of perspective. Their separate orbits appear along a shared arc from Earth.</p></div>
+              </article>
+              <div class="section-row"><div><p class="section-eyebrow">FIND THE PATTERNS</p><h3>Look a little closer</h3></div></div>
+              <a class="sky-entry" href="skywatching.html#dippers"><span class="sky-entry-icon dipper-icon" aria-hidden="true">✶</span><span><strong>Find Polaris</strong><small>Follow the Big Dipper’s pointer stars.</small></span><b aria-hidden="true">↗</b></a>
+              <a class="sky-entry" href="skywatching.html#patterns"><span class="sky-entry-icon constellation-icon" aria-hidden="true">✧</span><span><strong>Star patterns</strong><small>Orion, Cassiopeia, the Pleiades &amp; more.</small></span><b aria-hidden="true">↗</b></a>
+              <a class="sky-full-guide" href="skywatching.html">Open the full Skywatching guide <span aria-hidden="true">↗</span></a>
+              <p class="sky-disclaimer">Sky events vary with your location and date. This preview shows evergreen guides, not live predictions.</p>
+            </section>
+
+            <section class="app-view" id="view-saved" data-view="saved" role="tabpanel" tabindex="0" aria-labelledby="saved-heading" hidden>
+              <div class="view-heading compact-heading"><p class="view-eyebrow">YOUR OWN LITTLE UNIVERSE</p><h2 id="saved-heading" tabindex="-1">Saved.</h2><p>Keep the topics you want to revisit close at hand.</p></div>
+              <div class="saved-explainer"><span aria-hidden="true">⌑</span><p>Saved on this device only.<br /><strong>No account or registration needed.</strong></p></div>
+              <div class="topic-list saved-list" id="saved-list"></div>
+              <div class="saved-empty" id="saved-empty"><div class="empty-orbit" aria-hidden="true"><span>✧</span></div><h3>Your sky is wide open.</h3><p>Save a chapter from Explore and it will be waiting here on this device.</p><button type="button" data-open-view="explore">Browse chapters</button></div>
+            </section>
+          </div>
+
+          <nav class="app-tabbar" aria-label="App navigation" role="tablist">
+            <button class="app-tab is-current" type="button" role="tab" aria-selected="true" aria-controls="view-discover" data-tab="discover"><span class="tab-icon" aria-hidden="true">⌂</span><span>Discover</span></button>
+            <button class="app-tab" type="button" role="tab" aria-selected="false" aria-controls="view-explore" data-tab="explore"><span class="tab-icon" aria-hidden="true">⌕</span><span>Explore</span></button>
+            <button class="app-tab" type="button" role="tab" aria-selected="false" aria-controls="view-sky" data-tab="sky"><span class="tab-icon" aria-hidden="true">✧</span><span>Sky</span></button>
+            <button class="app-tab" type="button" role="tab" aria-selected="false" aria-controls="view-saved" data-tab="saved"><span class="tab-icon" aria-hidden="true">♡</span><span>Saved</span></button>
+          </nav>
+        </div>
+      </div>
+      <div class="device-caption"><span></span> INTERACTIVE APP CONCEPT <span></span></div>
+    </section>
+  </main>
+  <script src="assets/js/mobile-app.js"></script>
+</body>
+</html>

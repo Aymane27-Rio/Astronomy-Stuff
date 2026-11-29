@@ -2,6 +2,8 @@
 
 A small multi-page website showcasing animated astronomy scenes (Solar System, Black Hole, Supernova, Pulsar, Galaxy) with educational facts.
 
+The repository also contains an Expo / React Native app for Android and iOS. The app is a separate guest-first experience; saved chapters stay on the device and there is no account system.
+
 ## Quick start
 
 - Open `index.html` directly in your browser, or run a simple local server:
@@ -16,8 +18,20 @@ A small multi-page website showcasing animated astronomy scenes (Solar System, B
 - `supernova.html`
 - `pulsar.html`
 - `galaxy.html`
+- `mobile-app.html` – clickable phone concept preview
+- `mobile/` – native Android and iOS app
+
+## Mobile app
+
+1. Install Node.js LTS, then run `cd mobile` and `npm install`.
+2. Start the development server with `npx expo start`.
+3. Scan the QR code with Expo Go, or press `a` to open an Android emulator.
+
+Android Studio is only needed for an emulator. Building locally for the iOS Simulator requires macOS and Xcode; Expo's cloud build service is an option from Windows when you're ready to create installable builds.
 
 ## Structure
 
 - `assets/css/style.css` – shared styles
 - `assets/js/main.js` – shared scripts (stars, info panel, transitions)
+- `mobile/src/app/` – native screens and navigation
+- `mobile/src/data/topics.ts` – astronomy chapter content for the app

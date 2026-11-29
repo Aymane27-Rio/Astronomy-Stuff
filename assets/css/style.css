@@ -136,7 +136,6 @@ body[data-section="skywatching"]{background:radial-gradient(ellipse at 20% 10%,#
 .hero>p{max-width:650px;color:rgba(231,245,255,.83);font-size:clamp(1rem,1.7vw,1.15rem);line-height:1.65}
 .card-grid{margin-top:24px;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:14px;width:100%}
 .card{--card-accent:#77c8ff;grid-column:span 2;position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:18px;min-height:194px;padding:20px 22px 18px;overflow:hidden;text-align:left;background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.035));border:1px solid rgba(201,229,255,.18);border-radius:20px;color:#fff;text-decoration:none;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
-.card-grid>:nth-child(5){grid-column:2/span 2}
 .card::before{content:"";position:absolute;right:-26%;bottom:-35%;width:130px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--card-accent),transparent 68%);opacity:.3;filter:blur(6px);transition:transform .4s ease,opacity .4s ease}
 .card:hover{transform:translateY(-8px);border-color:color-mix(in srgb,var(--card-accent) 65%,white);box-shadow:0 18px 36px rgba(0,0,0,.38),0 0 28px color-mix(in srgb,var(--card-accent) 20%,transparent)}
 .card:hover::before{opacity:.58;transform:scale(1.35)}
@@ -145,6 +144,7 @@ body[data-section="skywatching"]{background:radial-gradient(ellipse at 20% 10%,#
 .card-solar{--card-accent:#ffd55f}.card-black-hole{--card-accent:#d49aff}.card-supernova{--card-accent:#ff8c50}.card-pulsar{--card-accent:#75c8ff}.card-galaxy{--card-accent:#b4d9ff}
 .card-physics{--card-accent:#82e4d1}
 .card-skywatching{--card-accent:#9acbff}
+.card-app-preview{--card-accent:#b7c7ff}
 
 /* Physics and maths chapter */
 .physics-page{width:min(1120px,100%);margin:0 auto;color:#eaf3ff}
@@ -235,7 +235,7 @@ body[data-section="skywatching"]{background:radial-gradient(ellipse at 20% 10%,#
   .solar-system{min-height:390px}
   .card-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
   .card-grid>:nth-child(5){grid-column:auto}
-  .card-grid>:nth-child(7){grid-column:3/span 2}
+  .card-grid>:nth-child(7){grid-column:2/span 2}.card-grid>:nth-child(8){grid-column:4/span 2}
   .force-grid,.term-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .maxwell-grid{grid-template-columns:1fr}
   .alignment-grid{grid-template-columns:1fr}.alignment-copy{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.sky-note{grid-template-columns:1fr;align-content:start;border:0;padding:7px}.orbit-perspective{grid-template-columns:1fr 1fr}.dipper-facts{grid-template-columns:1fr}
@@ -248,7 +248,7 @@ body[data-section="skywatching"]{background:radial-gradient(ellipse at 20% 10%,#
   .main{padding:150px 16px 68px}.scene{min-height:calc(100svh - 235px);gap:8px}.section-title{font-size:clamp(1.8rem,8vw,2.3rem)}
   .info-toggle{right:10px;padding:11px 6px}.info-panel{width:min(92vw,360px)}
   .solar-system{width:96vw;min-height:350px}.black-hole-container,.supernova-container,.pulsar-container,.galaxy-container{width:88vw}
-  .card-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.card-grid>:nth-child(5){grid-column:auto}.card-grid>:nth-child(7){grid-column:2/span 2}.card{min-height:174px;padding:15px;gap:13px}.card-icon{width:38px;font-size:1.4rem}.card p{font-size:.8rem}
+  .card-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.card-grid>:nth-child(5){grid-column:auto}.card-grid>:nth-child(7),.card-grid>:nth-child(8){grid-column:auto}.card{min-height:174px;padding:15px;gap:13px}.card-icon{width:38px;font-size:1.4rem}.card p{font-size:.8rem}
   .physics-main{padding:132px 15px 65px}.physics-hero{padding:36px 22px 38px;border-radius:22px}.physics-section{padding-top:60px}.force-grid,.term-grid{grid-template-columns:1fr}.force-card{min-height:200px}.model-layout{grid-template-columns:1fr}.unification-track{grid-template-columns:1fr;gap:9px}.unification-step,.unification-step:first-child,.unification-step:last-child{padding-left:25px}.physics-hero::after{right:-10%;top:20%;font-size:12rem}.equation{font-size:1.35rem}
   .sky-main{padding:132px 15px 65px}.sky-hero{padding:30px 23px;border-radius:22px}.sky-hero h1{font-size:clamp(2.65rem,12vw,3.6rem)}.sky-hero::after{right:-12%;font-size:12rem}.sky-section{padding-top:61px}.sky-jumps a{font-size:.78rem;padding:9px 11px}.alignment-grid,.alignment-copy,.orbit-perspective,.pattern-grid{grid-template-columns:1fr}.alignment-copy{gap:0;padding:12px 18px}.sky-note{grid-template-columns:36px 1fr;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1)}.sky-note:last-child{border-bottom:0}.orbit-perspective{padding:18px}.orbit-diagram{max-height:220px}.dipper-map .map-label{font-size:17px}.dipper-map .star-label{font-size:16px}.dipper-map .pointer-caption{font-size:13px}
   .maxwell-equation{font-size:1.4rem}
