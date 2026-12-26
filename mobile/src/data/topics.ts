@@ -69,6 +69,43 @@ export const topics: Topic[] = [
     sources: [{ label: 'NASA · Galaxy types', url: 'https://science.nasa.gov/universe/galaxies/types/' }, { label: 'NASA · Milky Way facts', url: 'https://science.nasa.gov/solar-system/solar-system-facts/' }],
   },
   {
+    slug: 'blood-moon', title: 'Blood Moons', category: 'LUNAR ECLIPSES', symbol: '☾', accent: '#ff8c82', summary: 'Why a totally eclipsed Moon can glow red.',
+    introduction: 'A “blood moon” is an informal name for the reddish Moon during a total lunar eclipse. Earth moves between the Sun and Moon, and the Moon passes into Earth’s darkest shadow, the umbra. It is still lit by sunlight that has travelled through the rim of Earth’s atmosphere.',
+    scene: 'The red Moon represents a total lunar eclipse. The illustration is simplified: the Moon’s orbit is tilted, and an eclipse happens only when the Sun, Earth, and Moon line up closely enough for the Moon to cross Earth’s shadow.',
+    facts: ['A total lunar eclipse can happen only at full Moon, but not every full Moon is eclipsed.', 'Earth’s atmosphere bends some sunlight into the umbra and scatters much of its shorter blue wavelengths out of the direct path.', 'The remaining red-orange light illuminates the Moon; clouds, dust, and aerosols can affect how dark or colorful it looks.', 'A lunar eclipse is safe to watch with the unaided eye, binoculars, or a telescope.', '“Blood moon” is a nickname, not a separate kind of Moon or a prediction of events on Earth.'],
+    sections: [
+      { title: 'A shadow with two parts', body: 'Earth casts a broad, faint penumbra and a darker central umbra. During a total lunar eclipse, the whole Moon enters the umbra. Partial and penumbral eclipses happen when only part—or none—of the Moon reaches that darkest region.' },
+      { title: 'Sunsets projected onto the Moon', body: 'Sunlight passing through Earth’s atmosphere is filtered and bent toward the umbra. Shorter blue wavelengths are scattered more strongly along the long atmospheric path, while red and orange light is more likely to continue through. The Moon reflects this filtered light back to us, much like seeing the combined glow of Earth’s sunrises and sunsets.' },
+      { title: 'Why the color changes', body: 'The Moon can look copper, orange, deep red, or very dim. The exact appearance depends on the state of Earth’s atmosphere and the Moon’s path through the shadow.' },
+    ],
+    sources: [{ label: 'NASA · Why the Moon turns red', url: 'https://science.nasa.gov/solar-system/moon/an-almost-total-lunar-eclipse/' }, { label: 'NASA · Blood Moon lunar eclipse', url: 'https://www.nasa.gov/image-article/blood-moon-lunar-eclipse/' }],
+  },
+  {
+    slug: 'supermoon', title: 'Supermoons', category: 'THE MOON', symbol: '◔', accent: '#ffd875', summary: 'A full Moon near its closest point to Earth.',
+    introduction: 'The Moon follows a slightly elliptical orbit, so its distance from Earth changes. A supermoon is a popular, informal term for a full Moon that occurs near perigee, the closest point in that orbit. It can look a little larger and brighter than a full Moon near apogee, its farthest point.',
+    scene: 'The comparison exaggerates the apparent-size difference so it is easy to see. A supermoon is only modestly larger to the eye than an average full Moon, and the Moon’s actual distance at perigee varies from orbit to orbit.',
+    facts: ['Perigee is the Moon’s closest orbital point to Earth; apogee is the farthest.', '“Supermoon” has no single official astronomical threshold, so definitions can vary.', 'A perigee full Moon can appear up to about 14% larger and 30% brighter than the year’s most distant full Moon, according to NASA.', 'A supermoon is not a different lunar phase: it is still a full Moon.', 'Supermoons and lunar eclipses are separate phenomena, though they can occasionally occur together.'],
+    sections: [
+      { title: 'An orbit that is not a perfect circle', body: 'The Moon’s orbit is elliptical rather than perfectly circular. It passes perigee and apogee during each orbit, but the full Moon usually occurs somewhere between those points.' },
+      { title: 'A small apparent-size change', body: 'Because the Moon is closer near perigee, its angular size increases. The difference is real but can be hard to judge by eye without comparing photographs made at the same scale. The familiar “Moon illusion” near the horizon is a separate effect of human perception, not the Moon physically growing.' },
+      { title: 'A little more tidal pull', body: 'When the Moon is near perigee, its gravitational influence on tides is somewhat stronger. Full and new Moons already produce spring tides; local coastlines, weather, and ocean shape also affect actual water levels.' },
+    ],
+    sources: [{ label: 'NASA · What is a supermoon?', url: 'https://science.nasa.gov/solar-system/skywatching/what-is-a-supermoon/' }, { label: 'NASA · Supermoons', url: 'https://science.nasa.gov/moon/supermoons/' }, { label: 'NASA JPL · How super is a supermoon?', url: 'https://www.jpl.nasa.gov/edu/resources/teachable-moment/whats-a-supermoon-and-just-how-super-is-it/' }],
+  },
+  {
+    slug: 'blue-sky', title: 'Why the Sky Is Blue', category: 'LIGHT & ATMOSPHERE', symbol: '☀', accent: '#82c9ff', summary: 'Sunlight scattered through the air paints the daytime sky.',
+    introduction: 'Sunlight looks white, but it contains a range of visible wavelengths. As it travels through Earth’s atmosphere, tiny gas molecules scatter the shorter wavelengths more strongly than the longer ones. Blue light scattered toward your eyes from across the sky gives a clear daytime sky its familiar color.',
+    scene: 'The rays and colored haze are a diagram of sunlight interacting with air molecules. The scattering is happening throughout the atmosphere, not in a solid blue dome above Earth.',
+    facts: ['Rayleigh scattering describes light scattered by particles much smaller than its wavelength, including molecules in clean air.', 'For ideal small particles, scattering strength rises steeply as wavelength gets shorter, approximately with the inverse fourth power of wavelength.', 'Violet light is scattered even more strongly than blue, but the Sun’s spectrum, atmospheric absorption, and the sensitivity of human vision help make the sky appear blue.', 'At sunset, sunlight travels through more atmosphere; much of the blue light is scattered out of the direct line of sight, leaving warmer colors prominent.', 'Cloud droplets and many larger atmospheric particles scatter visible colors more evenly, which is why clouds often look white or gray.'],
+    sections: [
+      { title: 'What Rayleigh scattering means', body: 'When light meets particles far smaller than its wavelength, the particles redirect some of that light in many directions. In Earth’s atmosphere, nitrogen and oxygen molecules scatter shorter visible wavelengths more strongly than longer wavelengths. Blue light from the Sun is therefore scattered across the sky and into your line of sight.' },
+      { title: 'Why blue, not violet?', body: 'Violet wavelengths are shorter and scatter strongly, but sunlight contains less violet than blue, some violet is absorbed high in the atmosphere, and human eyes are less sensitive to violet. The mixture is perceived as blue.' },
+      { title: 'From blue days to red sunsets', body: 'Near sunset, sunlight crosses a much longer atmospheric path before reaching you. More short-wavelength light is scattered away from the direct beam, so the Sun and nearby clouds can look orange or red. Smoke, dust, and clouds can change the colors further.' },
+      { title: 'The sky on other worlds', body: 'A planet’s sky color depends on its atmosphere, particles, and illumination. With very little atmosphere to scatter sunlight, the sky above the lunar surface looks black even while the ground is sunlit.' },
+    ],
+    sources: [{ label: 'NOAA National Weather Service · Why is the sky blue?', url: 'https://www.weather.gov/fgz/SkyBlue' }, { label: 'NOAA · Rayleigh scattering glossary', url: 'https://forecast.weather.gov/glossary.php?word=Rayleigh+Scattering' }],
+  },
+  {
     slug: 'physics', title: 'Physics & Maths', category: 'THE LAWS OF NATURE', symbol: '∑', accent: '#8fe2d0', summary: 'Forces, particles, and the search for unity.',
     introduction: 'The Standard Model describes known elementary particles and three fundamental interactions. It is a powerful framework, but it does not include gravity, so it is not a complete theory of everything.',
     scene: 'This chapter moves from the four fundamental interactions to the Standard Model and the question of how quantum physics might fit with gravity.',
