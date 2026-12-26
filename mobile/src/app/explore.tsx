@@ -9,7 +9,11 @@ export default function ExploreScreen() {
   const { saved, toggle } = useSavedTopics();
   const matches = useMemo(() => {
     const term = query.trim().toLowerCase();
-    return topics.filter((topic) => `${topic.title} ${topic.category} ${topic.summary} ${topic.introduction}`.toLowerCase().includes(term));
+    return topics.filter((topic) => {
+      const searchable = [topic.title, topic.category, topic.summary, topic.introduction, topic.scene,
+        ...topic.facts, ...topic.sections.flatMap((section) => [section.title, section.body]), ...topic.sources.map((source) => source.label)].join(' ');
+      return searchable.toLowerCase().includes(term);
+    });
   }, [query]);
 
   return (

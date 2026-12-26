@@ -1,5 +1,5 @@
 import { Link, Stack, useLocalSearchParams } from 'expo-router';
-import { Pressable, Text, View } from 'react-native';
+import { Linking, Pressable, Text, View } from 'react-native';
 import { Eyebrow, ScrollScreen, colors } from '@/components/space-ui';
 import { findTopic } from '@/data/topics';
 import { useSavedTopics } from '@/hooks/use-saved-topics';
@@ -22,8 +22,11 @@ export default function ChapterScreen() {
         </View>
         <View style={{ gap: 11 }}><Eyebrow>{topic.category}</Eyebrow><Text style={{ color: colors.text, fontSize: 33, lineHeight: 38, fontWeight: '900', letterSpacing: -1 }}>{topic.title}</Text><Text style={{ color: colors.soft, fontSize: 15, lineHeight: 24 }}>{topic.introduction}</Text></View>
         <Pressable onPress={() => toggle(topic.slug)} style={{ padding: 15, alignItems: 'center', borderRadius: 15, borderWidth: 1, borderColor: `${topic.accent}55`, backgroundColor: `${topic.accent}12` }}><Text style={{ color: topic.accent, fontSize: 12, fontWeight: '800' }}>{isSaved ? '★  Saved on this device' : '☆  Save this chapter'}</Text></Pressable>
-        <View style={{ gap: 12 }}><Eyebrow>THINGS TO TAKE WITH YOU</Eyebrow>{topic.facts.map((fact, index) => <View key={fact} style={{ flexDirection: 'row', gap: 12, padding: 15, backgroundColor: colors.panel, borderWidth: 1, borderColor: colors.border, borderRadius: 16 }}><Text style={{ color: topic.accent, fontSize: 12, fontWeight: '900' }}>0{index + 1}</Text><Text style={{ flex: 1, color: colors.soft, fontSize: 12, lineHeight: 19 }}>{fact}</Text></View>)}</View>
-        <Text style={{ color: '#718097', fontSize: 10, lineHeight: 16 }}>A starting point for exploration. The full website chapter has additional illustrations and detail.</Text>
+        <View style={{ gap: 10, padding: 16, backgroundColor: '#101b2b', borderWidth: 1, borderColor: `${topic.accent}35`, borderRadius: 18 }}><Eyebrow>WHAT YOU’RE SEEING</Eyebrow><Text style={{ color: colors.soft, fontSize: 12, lineHeight: 19 }}>{topic.scene}</Text></View>
+        <View style={{ gap: 11 }}><Eyebrow>KEY IDEAS</Eyebrow>{topic.facts.map((fact, index) => <View key={fact} style={{ flexDirection: 'row', gap: 12, padding: 15, backgroundColor: colors.panel, borderWidth: 1, borderColor: colors.border, borderRadius: 16 }}><Text style={{ color: topic.accent, fontSize: 12, fontWeight: '900' }}>{String(index + 1).padStart(2, '0')}</Text><Text style={{ flex: 1, color: colors.soft, fontSize: 12, lineHeight: 19 }}>{fact}</Text></View>)}</View>
+        <View style={{ gap: 11 }}><Eyebrow>GO A LITTLE DEEPER</Eyebrow>{topic.sections.map((section) => <View key={section.title} style={{ padding: 16, gap: 7, backgroundColor: colors.panel, borderWidth: 1, borderColor: colors.border, borderRadius: 17 }}><Text style={{ color: colors.text, fontSize: 14, fontWeight: '800' }}>{section.title}</Text><Text style={{ color: colors.soft, fontSize: 12, lineHeight: 19 }}>{section.body}</Text></View>)}</View>
+        {topic.sources.length > 0 && <View style={{ gap: 9 }}><Eyebrow>TRUSTED SOURCES</Eyebrow>{topic.sources.map((source) => <Pressable key={source.url} onPress={() => { void Linking.openURL(source.url).catch(() => undefined); }} accessibilityRole="link" style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', padding: 14, borderWidth: 1, borderColor: colors.border, borderRadius: 14, backgroundColor: '#0c1421' }}><Text style={{ color: '#a9d9ff', fontSize: 12, fontWeight: '700', flex: 1 }}>{source.label}</Text><Text style={{ color: '#a9d9ff', fontSize: 14 }}>↗</Text></Pressable>)}</View>}
+        <Link href="/explore" asChild><Pressable style={{ padding: 16, borderRadius: 16, backgroundColor: '#15263a', alignItems: 'center' }}><Text style={{ color: '#b6ddff', fontWeight: '800', fontSize: 12 }}>Continue exploring  →</Text></Pressable></Link>
       </ScrollScreen>
     </>
   );
