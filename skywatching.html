@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Learn to read planetary alignments, find the Big and Little Dipper, and recognize familiar constellations and star clusters." />
-  <title>Cosmic Phenomena | Skywatching</title>
+  <meta name="description" content="Explore planetary alignments, the Big and Little Dipper, blood moons, supermoons, and why Earth's sky appears blue." />
+  <title>Cosmic Phenomena | Skywatching, Moon &amp; Light</title>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body data-section="skywatching">
@@ -34,6 +34,8 @@
             <a href="#alignments">Planet alignments <span aria-hidden="true">↓</span></a>
             <a href="#dippers">The Dippers <span aria-hidden="true">↓</span></a>
             <a href="#patterns">More star patterns <span aria-hidden="true">↓</span></a>
+            <a href="#moon-events">Moon phenomena <span aria-hidden="true">↓</span></a>
+            <a href="#blue-sky">Blue sky &amp; light <span aria-hidden="true">↓</span></a>
           </nav>
         </header>
 
@@ -136,6 +138,54 @@
           </div>
         </section>
 
+        <section class="sky-section phenomenon-section" id="moon-events" aria-labelledby="moon-events-title">
+          <div class="sky-kicker">04 / OUR CHANGING MOON</div>
+          <h2 id="moon-events-title">Blood moons &amp; supermoons</h2>
+          <p class="sky-lede">The Moon’s dramatic names describe different pieces of orbital geometry. A blood moon is about Earth’s shadow and filtered sunlight; a supermoon is about the Moon’s distance when it is full.</p>
+          <div class="moon-phenomena-grid">
+            <article class="phenomenon-card blood-card">
+              <div class="phenomenon-art eclipse-art" role="img" aria-label="Sunlight passes through Earth's atmosphere into its shadow, making an eclipsed Moon appear red">
+                <span class="eclipse-sun"></span><span class="eclipse-earth"></span><span class="eclipse-shadow"></span><span class="eclipse-moon"></span>
+                <span class="eclipse-label sun-label">SUNLIGHT</span><span class="eclipse-label earth-label">EARTH</span><span class="eclipse-label moon-label">ECLIPSED MOON</span>
+              </div>
+              <div class="phenomenon-copy"><span class="pattern-type">TOTAL LUNAR ECLIPSE</span><h3>Why a blood moon turns red</h3><p>Earth moves between the Sun and Moon, and the Moon crosses Earth’s darkest shadow, the <strong>umbra</strong>. Some sunlight bends through Earth’s atmosphere into that shadow. Much of the blue light is scattered out of the direct path, leaving red-orange light to reach and illuminate the Moon.</p>
+                <ul class="phenomenon-facts"><li>A total lunar eclipse can happen only at full Moon, but Earth’s shadow misses most full Moons because the lunar orbit is tilted.</li><li>Dust, clouds, and aerosols in Earth’s atmosphere can change how dim or red the eclipsed Moon appears.</li><li>“Blood moon” is an informal nickname, not a separate lunar phase.</li></ul>
+              </div>
+            </article>
+            <article class="phenomenon-card super-card">
+              <div class="phenomenon-art orbit-art" role="img" aria-label="The Moon follows an elliptical orbit with perigee closer to Earth and apogee farther away">
+                <span class="moon-orbit"></span><span class="orbit-earth"></span><span class="orbit-moon near-moon"></span><span class="orbit-moon far-moon"></span>
+                <span class="orbit-caption near-caption">PERIGEE · CLOSER</span><span class="orbit-caption far-caption">APOGEE · FARTHER</span>
+              </div>
+              <div class="phenomenon-copy"><span class="pattern-type">FULL MOON NEAR PERIGEE</span><h3>What makes a supermoon?</h3><p>The Moon’s orbit is slightly elliptical. When a full Moon occurs near <strong>perigee</strong>, the closest point to Earth, it appears a little larger and brighter than a full Moon near <strong>apogee</strong>, the farthest point.</p>
+                <ul class="phenomenon-facts"><li>“Supermoon” is a popular term without one universally fixed astronomical cutoff.</li><li>NASA compares a perigee full Moon with the faintest, most distant full Moon of the year: it can appear up to about 14% larger and 30% brighter.</li><li>The horizon Moon illusion is a perception effect; it is separate from the small, real distance-related size change.</li></ul>
+              </div>
+            </article>
+          </div>
+          <p class="sky-tip"><strong>Not mutually exclusive:</strong> a supermoon and a lunar eclipse are different phenomena, but they can happen at the same time when a full Moon near perigee also passes through Earth’s shadow.</p>
+        </section>
+
+        <section class="sky-section phenomenon-section" id="blue-sky" aria-labelledby="blue-sky-title">
+          <div class="sky-kicker">05 / LIGHT THROUGH AIR</div>
+          <h2 id="blue-sky-title">Why is the sky blue?</h2>
+          <p class="sky-lede">The color comes from sunlight being redirected by the molecules in Earth’s atmosphere. This wavelength-dependent process is called <strong>Rayleigh scattering</strong>.</p>
+          <div class="light-explainer">
+            <div class="light-art" role="img" aria-label="White sunlight enters the atmosphere; short blue wavelengths scatter through the sky while longer red wavelengths continue more directly">
+              <div class="light-source">☀<span>WHITE SUNLIGHT</span></div>
+              <div class="light-beam incoming-beam"></div>
+              <div class="air-layer"><span class="air-label">AIR MOLECULES</span><i class="molecule molecule-one"></i><i class="molecule molecule-two"></i><i class="molecule molecule-three"></i><i class="molecule molecule-four"></i><i class="molecule molecule-five"></i></div>
+              <div class="scatter-ray ray-blue ray-one"></div><div class="scatter-ray ray-blue ray-two"></div><div class="scatter-ray ray-blue ray-three"></div><div class="light-beam outgoing-beam"></div>
+              <div class="light-legend"><span class="blue-key">Blue · scattered strongly</span><span class="red-key">Red · travels more directly</span></div>
+            </div>
+            <div class="light-copy">
+              <article class="sky-note"><span class="note-mark">01</span><div><h3>Small molecules scatter short waves</h3><p>Air molecules are much smaller than visible-light wavelengths. They scatter shorter blue and violet wavelengths more strongly than longer red wavelengths. In the ideal Rayleigh limit, scattering varies approximately as 1/λ⁴.</p></div></article>
+              <article class="sky-note"><span class="note-mark">02</span><div><h3>Our eyes see a blue sky</h3><p>Violet scatters even more strongly, but the Sun provides less violet than blue, some violet is absorbed high in the atmosphere, and human vision is less sensitive to violet. The combined scattered light looks blue.</p></div></article>
+              <article class="sky-note"><span class="note-mark">03</span><div><h3>Sunsets take the long way</h3><p>At sunrise and sunset, sunlight travels through more atmosphere. More blue light is scattered away from the direct beam, so reds and oranges become more visible. Dust, smoke, and clouds can shift the colors too.</p></div></article>
+            </div>
+          </div>
+          <p class="sky-tip"><strong>On the Moon:</strong> with almost no atmosphere to scatter sunlight, the lunar sky looks black even when the surface is in full sunshine. Cloud droplets are much larger than air molecules and scatter many visible colors more evenly, so clouds often look white.</p>
+        </section>
+
         <section class="sky-section sky-sources" aria-labelledby="sky-sources-title">
           <div class="sky-kicker">KEEP EXPLORING</div><h2 id="sky-sources-title">Trusted sky guides</h2>
           <div class="sky-source-links">
@@ -143,6 +193,9 @@
             <a href="https://science.nasa.gov/solar-system/skywatching/" target="_blank" rel="noopener noreferrer">NASA · Skywatching ↗</a>
             <a href="https://assets.science.nasa.gov/content/dam/science/hpd/heat/misc-files/Alaska-Flag-Ornament-Activity.pdf" target="_blank" rel="noopener noreferrer">NASA · Big Dipper and Polaris ↗</a>
             <a href="https://www.iau.org/IAU/Astronomy-FAQs/Constellations.aspx" target="_blank" rel="noopener noreferrer">IAU · Constellations and asterisms ↗</a>
+            <a href="https://science.nasa.gov/solar-system/moon/an-almost-total-lunar-eclipse/" target="_blank" rel="noopener noreferrer">NASA · Why eclipsed Moons turn red ↗</a>
+            <a href="https://science.nasa.gov/solar-system/skywatching/what-is-a-supermoon/" target="_blank" rel="noopener noreferrer">NASA · Supermoons ↗</a>
+            <a href="https://www.weather.gov/fgz/SkyBlue" target="_blank" rel="noopener noreferrer">NOAA · Why the sky is blue ↗</a>
           </div>
           <p class="sky-chart-note">Star charts here are simplified illustrations, not a live sky map. The view changes with your location, date, and time.</p>
         </section>
