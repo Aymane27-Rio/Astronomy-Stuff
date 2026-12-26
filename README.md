@@ -10,6 +10,12 @@ The repository also contains an Expo / React Native app for Android and iOS. The
   - Python 3: `python -m http.server 5500` then visit http://localhost:5500/
   - Node: `npx serve -p 5500`
 
+## Continuous integration and deployment
+
+The GitHub Actions workflow in `.github/workflows/ci-cd.yml` runs on pull requests and pushes to `main`. It checks local website links and anchors, installs the mobile app dependencies, runs lint and TypeScript checks, and exports the Expo web build. A successful push to `main` also publishes the static website to GitHub Pages. Pull requests run the checks but do not deploy.
+
+The current pipeline publishes the website and validates the mobile app. Android and iOS installable builds can be added later when Expo EAS credentials and release targets are configured.
+
 ## Pages
 
 - `index.html` – landing page
