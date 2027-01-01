@@ -24,6 +24,9 @@ The current pipeline publishes the website and validates the mobile app. Android
 - `supernova.html`
 - `pulsar.html`
 - `galaxy.html`
+- `skywatching.html` – alignments, star patterns, lunar phenomena, and light in Earth's atmosphere
+- `physics.html` – fundamental forces, particles, and unification
+- `about.html` – project purpose, learning approach, and topic guide
 - `mobile-app.html` – clickable phone concept preview
 - `mobile/` – native Android and iOS app
 
